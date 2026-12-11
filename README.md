@@ -4,7 +4,7 @@ Code and derived data for
 
 > Stanwicks LL, Ostrowski LM, Todesco M, Siddiqui A, McPherson T, Gorman JC, Gentner TQ.
 > *Real-Time Sensorimotor Error Processing Shapes Ongoing Song Production in Two Species of Songbirds.*
-> [journal, year, DOI]
+
 
 Each notebook in `notebooks/` draws the panels of one or more figures from a single file in `data/`, and fits the models behind any statistics shown on those panels. The notebooks in `data_pipeline/` show how the files in `data/` were made from the recordings.
 
